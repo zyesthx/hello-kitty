@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para ti 💗</title>
+  <style>
+    body {
+      background-color: #ffd6e8;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 50px;
+    }
+
+    h1 {
+      color: #ff4d88;
+    }
+
+    img {
+      width: 200px;
+      margin: 20px;
+    }
+
+    button {
+      font-size: 18px;
+      padding: 10px 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    #si {
+      background-color: #ff66a3;
+      color: white;
+    }
+
+    #no {
+      background-color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>¿Quieres ser mi San Valentín? 💕</h1>
+
+  <img src="https://i.pinimg.com/564x/8a/2f/62/8a2f62b6c6f5b6b5a0e5c7a44b9d9d6c.jpg" alt="Hello Kitty">
+
+  <br>
+
+  <button id="si" onclick="alert('Sabía que dirías que sí 💖')">Sí</button>
+  <button id="no" onmouseover="moverNo()">No</button>
+
+  <script>
+    function moverNo() {
+      const boton = document.getElementById("no");
+      boton.style.position = "absolute";
+      boton.style.left = Math.random() * 80 + "%";
+      boton.style.top = Math.random() * 80 + "%";
+    }
+  </script>
+
+</body>
+</html>
